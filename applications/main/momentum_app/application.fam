@@ -1,6 +1,6 @@
 App(
     appid="momentum_app",
-    name="Momentum",
+    name="G4MEOVER",
     apptype=FlipperAppType.MENUEXTERNAL,
     entry_point="momentum_app",
     stack_size=2 * 1024,
