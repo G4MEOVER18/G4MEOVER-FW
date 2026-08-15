@@ -1,3 +1,35 @@
+## G4MEOVER-FW v2.0.0 — 2026-08-05
+
+Eigenständiger, weiterentwickelter Fork auf Basis **Momentum mntm-012**.
+
+### Eigene Identität (Arcade / „GAME OVER"-Designsystem)
+- **Bootsequenz** (7 Frames): CRT-Power-on → Glitch → Wordmark-Reveal → „// PWNED BY YOU"
+- **Passport**: G4MEOVER-Layout + Skull-Mascots (happy / okay / bad = X-Augen)
+- **Desktop-Idle**: eigenes Asset-Pack `G4MEOVER` (Arcade-Attract-Loop, blinkender Skull + Glitch-Sweep) als **Default**
+- **README-Banner** + durchgängiges Branding `g4meover-2.0.0` (Origin, Version, About, CLI, alle sichtbaren Labels)
+
+### UX
+- **Eigene Hauptmenü-Reihenfolge**: Pentest-Tools nach vorn (SubGHz → NFC → RFID → IR → Bad USB → GPIO → …)
+- **Power-App-Keybinds** (Desktop-Langdruck): ▲ RollForge · ▼ FlipperJammer · ▶ ProtoPirate
+
+### Features / Fork-Verbesserungen
+- **MTP reaktiviert** — Upstream lieferte die MTP-App (USB-Dateiübertragung) durch ungültige appid deaktiviert aus; hier gefixt.
+- **Erweitertes MIFARE-Dictionary**: 2.475 → **4.475 Keys** (Merge Momentum-Basis + UberGuidoZ / Proxmark3 Iceman / RFIDResearchGroup) → deutlich höhere NFC-Dictionary-Trefferquote.
+- **Pentest-Default**: SubGHz erweiterter Frequenzbereich + Region-Bypass vorkonfiguriert (`extend_range.txt`; nur für autorisierte Tests).
+
+### Vorinstallierte Apps (268 in Resources)
+- Volle Community-Pentest-Suite (Marauder, Ghost ESP, Evil Portal, Blackhat, MFKey, NFC Magic, Picopass, Seader, Metroflip, SubGHz-Bruteforcer, NRF24-Suite, Fuzzer …)
+- **G4MEOVER Power-Suite**: RollForge, RollJam, RollLab, ProtoPirate, FlipperJammer, lora_ukfe
+- **Seltene Nicht-Katalog-Tools**: FlipDeFlock (Counter-Surveillance), Wendigo (WiFi/BT-Recon), FZ_nRF24_jammer
+
+### Bekannte offene Punkte
+- `cli_bridge` (CLI-GUI Bridge) bleibt deaktiviert — benötigt Portierung auf die neue mntm-012-CLI-Session-API (`CliSession` / `CliCommandTree` entfernt).
+
+### Credits & Lizenz
+Basierend auf **Momentum Firmware** (Next-Flip) und **Flipper Zero OFW** (Flipper Devices). Lizenziert unter **GPL-3.0**. Alle Upstream-Autoren behalten ihre Rechte; G4MEOVER-FW ist eine abgeleitete Arbeit für autorisierte Security-Forschung.
+
+---
+
 ### Breaking Changes:
 - OFW: JS: SDK 1.0:
   - Scripts using these modules will need to be updated
