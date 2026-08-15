@@ -4,7 +4,7 @@ import os
 
 # For more details on these options, run 'fbt -h'
 
-FIRMWARE_ORIGIN = "Momentum"
+FIRMWARE_ORIGIN = "G4MEOVER"
 
 # Default hardware target
 TARGET_HW = 7
@@ -41,6 +41,9 @@ if not os.environ.get("DIST_SUFFIX"):
     DIST_SUFFIX = DIST_SUFFIX.replace("/", "-")
     # Instead, FW version uses tag name (mntm-xxx), or "mntm-dev" if not a tag (see scripts/version.py)
     # You can get commit and branch info in firmware with appropriate version_get_*() calls
+
+# G4MEOVER-FW v2: feste Distributions-Kennung (ueberschreibt git-basierte Benennung)
+DIST_SUFFIX = "g4meover-2.0.0"
 
 # Skip external apps by default
 SKIP_EXTERNAL = False

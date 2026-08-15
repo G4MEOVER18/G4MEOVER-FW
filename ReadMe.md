@@ -3,7 +3,7 @@
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo_dark.png">
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/logo_light.png">
     <img
-        alt="Momentum Firmware"
+        alt="G4MEOVER-FW"
         src=".github/assets/logo_dark.png">
   </picture>
 </p>
