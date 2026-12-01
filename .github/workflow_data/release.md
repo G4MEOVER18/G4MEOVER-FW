@@ -1,24 +1,18 @@
 ## ⬇️ Download
->### [🖥️ Web Updater (chrome)](https://momentum-fw.dev/update?version={VERSION_TAG}) [recommended]
+>### [🐬 qFlipper Package (.tgz)](https://github.com/G4MEOVER18/G4MEOVER-FW/releases/download/{VERSION_TAG}/flipper-z-f7-update-{VERSION_TAG}.tgz)
 
->### [☁️ Flipper Lab/App (chrome/mobile)](https://lab.flipper.net/?url=https://up.momentum-fw.dev/builds/firmware/{VERSION_TAG}/flipper-z-f7-update-{VERSION_TAG}.tgz&channel=release-cfw&version={VERSION_TAG})
+>### [📦 Zipped Archive (.zip)](https://github.com/G4MEOVER18/G4MEOVER-FW/releases/download/{VERSION_TAG}/flipper-z-f7-update-{VERSION_TAG}.zip)
 
->### [🐬 qFlipper Package (.tgz)](https://github.com/Next-Flip/Momentum-Firmware/releases/download/{VERSION_TAG}/flipper-z-f7-update-{VERSION_TAG}.tgz)
+Install with qFlipper: open the app, connect your Flipper over USB, and point it at the .tgz package above.
 
->### [📦 Zipped Archive (.zip)](https://github.com/Next-Flip/Momentum-Firmware/releases/download/{VERSION_TAG}/flipper-z-f7-update-{VERSION_TAG}.zip)
+## ❤️ Support G4MEOVER
+If you find G4MEOVER-FW useful, spread the word. To support development directly:
 
-**Check the [install guide](https://github.com/Next-Flip/Momentum-Firmware#install) if you're not sure, or [join our Discord](https://discord.gg/momentum) if you have questions or encounter issues!**
+> **PayPal**: https://paypal.me/Freakbank1
 
-## ❤️ Support
-If you enjoy the firmware please __**spread the word!**__ And if you really love it, maybe consider donating to the team? :D
+> **Bitcoin**: `39vZWmnUwDReQ15BwqQXzyqVQ6U8LardEf`
 
-> **[Ko-fi](https://ko-fi.com/willyjl)**: One-off or Recurring, No signup required
-
-> **[PayPal](https://paypal.me/willyjl1)**: One-off, Signup required
-
-> **BTC**: `1EnCi1HF8Jw6m2dWSUwHLbCRbVBCQSyDKm`
-
-**Thank you <3**
+**Thanks for running G4MEOVER. // PWNED BY YOU**
 
 ## 🚀 Changelog
 {CHANGELOG}

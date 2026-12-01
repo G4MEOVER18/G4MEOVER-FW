@@ -1,7 +1,7 @@
 #include "u2f_view.h"
 #include <gui/elements.h>
 #include <assets_icons.h>
-#include <momentum/momentum.h>
+#include <g4meover/g4meover.h>
 
 struct U2fView {
     View* view;

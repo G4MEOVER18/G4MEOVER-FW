@@ -1,9 +1,11 @@
 Import("env")
 
+# Kompatibilitaets-Shim: haelt den alten <momentum/...>-Pfad als SDK-Header,
+# damit externe Apps weiter bauen. Implementierung liegt in lib/g4meover.
 env.Append(
     SDK_HEADERS=[
-        File("../../icons/assets_icons.h"),
         File("momentum.h"),
+        File("settings.h"),
     ],
     LINT_SOURCES=[
         Dir("."),
@@ -12,9 +14,7 @@ env.Append(
 
 libenv = env.Clone(FW_LIB_NAME="momentum")
 libenv.ApplyLibFlags()
-
 sources = libenv.GlobRecursive("*.c")
-
 lib = libenv.StaticLibrary("${FW_LIB_NAME}", sources)
 libenv.Install("${LIB_DIST_DIR}", lib)
 Return("lib")

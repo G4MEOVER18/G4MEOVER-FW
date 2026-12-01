@@ -7,7 +7,7 @@
 
 #include <assets_icons.h>
 
-#include <momentum/momentum.h>
+#include <g4meover/g4meover.h>
 
 typedef struct {
     FuriSemaphore* semaphore;
