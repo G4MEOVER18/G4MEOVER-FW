@@ -1,0 +1,7 @@
+# Gepruefte Fehlalarme der Geheimnissuche (Arbeitsbaum, --no-git).
+# Format datei:regel:zeile. Geprueft 2026-12-18 von Hand, Werte angesehen:
+# Konstanten-/Variablennamen (count_key_package, plantain_4k_keys_legacy), kein Schluesselwert.
+# Jeder neue Fund blockiert weiter.
+applications/debug/subghz_test/protocol/princeton_for_testing.c:generic-api-key:70
+applications/debug/subghz_test/protocol/princeton_for_testing.c:generic-api-key:73
+applications/main/nfc/plugins/supported_cards/plantain.c:generic-api-key:175
