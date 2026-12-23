@@ -8,6 +8,8 @@
   </picture>
 </p>
 
+<p align="center"><em><strong>The Soul Beneath the Silicon.</strong></em></p>
+
 <h2 align="center">
   <a href="#Install">Install</a> · <a href="#list-of-changes">Features</a> · <a href="https://discord.gg/momentum">Discord</a> · <a href="#%EF%B8%8F-support">Donate</a>
 </h2>
@@ -208,3 +210,7 @@ If you enjoy the firmware please __**spread the word!**__ And if you really love
 > **BTC**: `1EnCi1HF8Jw6m2dWSUwHLbCRbVBCQSyDKm`
 
 **Thank you <3**
+
+---
+
+<p align="center"><em>Rewrite the Machine's Instinct.</em></p>
